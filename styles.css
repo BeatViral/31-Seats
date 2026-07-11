@@ -153,19 +153,6 @@ svg {
   gap: 16px;
 }
 
-.invite-chip {
-  display: inline-flex;
-  align-items: center;
-  gap: 9px;
-  color: #f4f9ff;
-  font-size: 15px;
-  white-space: nowrap;
-}
-
-.invite-chip svg {
-  color: #edf5ff;
-}
-
 .icon-button,
 .ghost-button,
 .primary-button {
@@ -1022,10 +1009,6 @@ p {
     grid-column: 1 / -1;
     flex-wrap: wrap;
     gap: 10px;
-  }
-
-  .invite-chip {
-    width: 100%;
   }
 
   .hero {
